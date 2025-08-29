@@ -55,6 +55,12 @@ export default {
       this.result = `${this.valueText} ${this.valueNum} ${this.operator} = ${this.result}`;
     },
   },
+  beforeUpdate() {
+    console.log("beforeUpdate");
+  },
+  updated() {
+    console.log("updated");
+  },
 };
 </script>
 

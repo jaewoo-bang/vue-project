@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      console.log("fetch"); // 상품목록 콘솔출력. post요청.
+      fetch("http://localhost:3000/api/productImageInsert", {
+        method: "post",
+        headers: {
+          "Content-Type": "application/json;chatset=utf-8",
+        },
+        body: JSON.stringify({
+          param: [{ product_id: 9, type: 2, path: "sample.jpg" }],
+        }),
+      })
+        .then((response) => response.json()) // 서버에서 JSON 응답 받기
+        .then((result) => {
+          console.log(result); // 상품목록 콘솔 출력
+        })
+        .catch((err) => {
+          console.error(err);
+        });
+    </script>
+  </body>
+</html>
