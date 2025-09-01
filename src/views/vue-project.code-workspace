@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"name": "vue-project",
+		"path": "../.."
+	},
+	{
+		"name": "node",
+		"path": "../../../../node"
+	}
+],
+  "settings": {}
+}
